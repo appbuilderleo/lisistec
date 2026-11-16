@@ -4,32 +4,19 @@ import {
   ArrowRight,
   ExternalLink,
   ArrowUpRight,
-  ShoppingCart,
-  HeartPulse,
-  HeartHandshake,
-  UtensilsCrossed,
-  Palmtree,
-  Apple,
   Hotel,
+  GraduationCap,
+  Apple,
+  UtensilsCrossed,
+  HeartPulse,
+  Palmtree,
 } from "lucide-react";
 import { getWhatsAppUrl } from "@/lib/constants";
 
 const projects = [
   {
-    id: "stoka",
-    code: "PRJ // 01",
-    title: "STOKA: Gestão de Vendas, Stock e PDV",
-    category: "Retalho & Supermercados",
-    description:
-      "Sistema comercial completo que integra ponto de venda (POS), controlo de stock multi-armazém, alerta de rotura e relatórios de caixa para supermercados e lojas em Moçambique.",
-    tags: ["Ponto de Venda", "Gestão de Stock", "Faturação", "Retalho"],
-    url: "https://stoka-three.vercel.app/",
-    icon: ShoppingCart,
-    heroImage: "/projects/stoka-hero.png",
-  },
-  {
     id: "livehotel",
-    code: "PRJ // 02",
+    code: "PRJ // 01",
     title: "LIVE HOTEL: Santuário Costeiro & Resort",
     category: "Hospitalidade & Resorts",
     description:
@@ -40,20 +27,20 @@ const projects = [
     heroImage: "/projects/livehotel-hero.png",
   },
   {
-    id: "vilaflor",
-    code: "PRJ // 03",
-    title: "VILA FLOR: Casa de Praia em Ponta do Ouro",
-    category: "Turismo & Alojamento",
+    id: "escolauniversal",
+    code: "PRJ // 02",
+    title: "ESCOLA UNIVERSAL: Portal & Gestão Académica",
+    category: "Educação & Ensino",
     description:
-      "Plataforma digital exclusiva para casa de praia colonial pé na areia em Ponta do Ouro. Apresenta acomodações de alto padrão, galeria imersiva e integração oficial com Airbnb Superhost.",
-    tags: ["Turismo & Hotelaria", "Ponta do Ouro", "Alojamento", "Next.js"],
-    url: "https://vilaflor.vercel.app/",
-    icon: Palmtree,
-    heroImage: "/projects/vilaflor-hero.png",
+      "Instituição de ensino moderna com visita arquitectónica interactiva, 35 salas equipadas, laboratórios, biblioteca e ecossistema de gestão académica integrada.",
+    tags: ["Ensino & Educação", "Campus Moderno", "Portal Académico", "Next.js"],
+    url: "https://escolauniversal-site.vercel.app/",
+    icon: GraduationCap,
+    heroImage: "/projects/escolauniversal-hero.png",
   },
   {
     id: "frutas",
-    code: "PRJ // 04",
+    code: "PRJ // 03",
     title: "FRUTAS: Distribuição & E-Commerce",
     category: "Comércio & Distribuição",
     description:
@@ -62,6 +49,18 @@ const projects = [
     url: "https://frutas-zeta.vercel.app/",
     icon: Apple,
     heroImage: "/projects/frutas-hero.png",
+  },
+  {
+    id: "muliba",
+    code: "PRJ // 04",
+    title: "MULIBA: Gastronomia & Encomendas Online",
+    category: "Restauração & Comércio",
+    description:
+      "Plataforma digital para restauração com menu interactivo por categorias, encomendas para entrega ou recolha e sistema de reserva de mesas em tempo real.",
+    tags: ["Menu Digital", "Encomendas Online", "Reservas"],
+    url: "https://muliba.vercel.app/",
+    icon: UtensilsCrossed,
+    heroImage: "/projects/muliba-hero.png",
   },
   {
     id: "medspa",
@@ -76,16 +75,16 @@ const projects = [
     heroImage: "/projects/medspa-hero.png",
   },
   {
-    id: "muliba",
+    id: "vilaflor",
     code: "PRJ // 06",
-    title: "MULIBA: Gastronomia & Encomendas Online",
-    category: "Restauração & Comércio",
+    title: "VILA FLOR: Casa de Praia em Ponta do Ouro",
+    category: "Turismo & Alojamento",
     description:
-      "Plataforma digital para restauração com menu interactivo por categorias, encomendas para entrega ou recolha e sistema de reserva de mesas em tempo real.",
-    tags: ["Menu Digital", "Encomendas Online", "Reservas"],
-    url: "https://muliba.vercel.app/",
-    icon: UtensilsCrossed,
-    heroImage: "/projects/muliba-hero.png",
+      "Plataforma digital exclusiva para casa de praia colonial pé na areia em Ponta do Ouro. Apresenta acomodações de alto padrão, galeria imersiva e integração oficial com Airbnb Superhost.",
+    tags: ["Turismo & Hotelaria", "Ponta do Ouro", "Alojamento", "Next.js"],
+    url: "https://vilaflor.vercel.app/",
+    icon: Palmtree,
+    heroImage: "/projects/vilaflor-hero.png",
   },
 ];
 
