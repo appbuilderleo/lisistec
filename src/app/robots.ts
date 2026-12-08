@@ -1,6 +1,8 @@
 import { MetadataRoute } from "next";
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://lisis-tecnologias.vercel.app";
+const baseUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://lisistec.vercel.app"
+).replace(/\/+$/, "");
 
 export default function robots(): MetadataRoute.Robots {
   return {
